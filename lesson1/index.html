@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .container {
+        display: grid;
+        grid-template-columns: auto auto auto auto auto auto auto;
+        grid-template-rows: 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+        background-color: rgb(181, 179, 126);
+        padding: 20px;
+        border: 2px solid brown;
+        border-radius: 20px;
+        column-gap: 20px;
+        row-gap: 20px;
+      }
+      .item {
+        background-color: rgb(160, 133, 185);
+        text-align: center;
+        font-size: 30px;
+        border-radius: 20px;
+        border: 2px solid brown;
+        padding: 20px;
+      }
+      .item-1 {
+        grid-column-start: 1;
+        grid-column-end: 2;
+        grid-row-start: 1;
+        grid-row-end: 4;
+        background-color: rgb(191, 200, 19);
+        text-align: center;
+        font-size: 30px;
+        border-radius: 20px;
+        border: 2px solid brown;
+        padding: 20px;
+      }
+      .item-2 {
+        grid-column-start: 2;
+        grid-column-end: 4;
+        grid-row-start: 1;
+        grid-row-end: 4;
+        background-color: rgb(10, 170, 143);
+        text-align: center;
+        font-size: 30px;
+        border-radius: 20px;
+        border: 2px solid brown;
+        padding: 20px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="item-1">1</div>
+      <div class="item-2">2</div>
+      <div class="item">3</div>
+      <div class="item">4</div>
+      <div class="item">5</div>
+      <div class="item">6</div>
+      <div class="item">7</div>
+      <div class="item">8</div>
+      <div class="item">9</div>
+    </div>
+  </body>
+</html>
